@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Perfil Multitema</title>
+
+    <!-- Vinculación de la Hoja de Estilos CSS Externa -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>¡Espacio Personal Multitema! 🎭</h1>
+    <div class="card">
+        <h2>Sobre mí</h2>
+        <p>Esta página puede cambiar su piel visual sin alterar su contenido HTML.</p>
+    </div>
+    <div class="card">
+        <h2>Sección de Proyectos</h2>
+        <p>Visitá mi repositorio en <a href="https://github.com" target="_blank">GitHub</a>.</p>
+    </div>
+</body>
+</html>
